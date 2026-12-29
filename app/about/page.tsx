@@ -197,7 +197,7 @@ export default function AboutPage() {
             </div>
             <div className={styles.directoryGrid}>
               {[
-                { name: "", role: "Officer in Charge", division: "Construction and Maintenance Division" },
+                { name: "", role: "Officer in Charge", division: "Construction and Maintenance Division", photo: "/NO_PROF.jpg" },
                 { name: "Ms. Michelle V. Patanindagat", role: "Officer in Charge", division: "Human Resources Division", photo: "/board/mich.png" },
                 { name: "Ms. Elaine L. Liveta, CPA", role: "Officer in Charge", division: "Accounting and Cash Management Division", photo: "/board/maamelaine.png" },
                 { name: "Engr. Edvan Rhey O. Reyes", role: "Officer in Charge", division: "Administrative and General Services Division", photo: "/board/sired.png" },
