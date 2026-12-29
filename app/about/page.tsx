@@ -165,7 +165,7 @@ export default function AboutPage() {
           <Heading number="05" title="The people behind our purpose" />
           <div className={styles.leaders}>
             <Portrait name="Ms. Narcisa L. Montano" role="Chairperson, Board of Directors" photo="/board/narcisa-montano.png" />
-            <Portrait name="" role="General Manager" photo="/NO_PROF.jpg" />
+            <Portrait name="Engr. Adelaida N. Talatala" role="General Manager" photo="/board/adelaida-talatala.jpg" />
           </div>
           <div className={styles.directory}>
             <div>
@@ -175,7 +175,7 @@ export default function AboutPage() {
               {[
                 { name: "Ms. Nena V. Lubigan", role: "Vice Chairperson", photo: "/board/nena-lubigan.png" },
                 { name: "Ms. Eufrosina L. Ortiz", role: "Secretary", photo: "/board/eufrosina-ortiz.png" },
-                { name: "Engr. Adelaida N. Talatala", role: "Member", photo: "/board/adelaida-talatala.jpg" },
+                { name: "Mr. Lorenzo R. Sisante", role: "Member", photo: "/board/sironchie.png" },
                 { name: "Ms. Villa C. Rivera", role: "Member", photo: "/board/villa-rivera.jpg" },
               ].map(({ name, role, photo }) => (
                 <article key={name} className={styles.boardCard}>
@@ -197,7 +197,7 @@ export default function AboutPage() {
             </div>
             <div className={styles.directoryGrid}>
               {[
-                { name: "Mr. Lorenzo R. Sisante", role: "Interim Officer in Charge", division: "Construction and Maintenance Division", photo: "/board/sironchie.png" },
+                { name: "", role: "Officer in Charge", division: "Construction and Maintenance Division" },
                 { name: "Ms. Michelle V. Patanindagat", role: "Officer in Charge", division: "Human Resources Division", photo: "/board/mich.png" },
                 { name: "Ms. Elaine L. Liveta, CPA", role: "Officer in Charge", division: "Accounting and Cash Management Division", photo: "/board/maamelaine.png" },
                 { name: "Engr. Edvan Rhey O. Reyes", role: "Officer in Charge", division: "Administrative and General Services Division", photo: "/board/sired.png" },
